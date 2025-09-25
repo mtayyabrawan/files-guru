@@ -1,18 +1,22 @@
 {
-  "name": "files-guru",
-  "version": "1.0.3",
-  "description": "Handles Files",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Muhammad-Tayyab-Awan/files-guru.git"
-  },
-  "keywords": [
-    "Files"
-  ],
-  "author": "muhammad-tayyab-awan",
-  "license": "MIT"
+    "name": "files-guru",
+    "version": "1.0.3",
+    "description": "Handles Files (Delete, Create, Update and other file manipulation) at next level",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "type": "module",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mtayyabrawan/files-guru.git"
+    },
+    "keywords": [
+        "Files",
+        "File Handling",
+        "fs",
+        "files-guru"
+    ],
+    "author": "Muhammad Tayyab <tayyabpasha1918@gmail.com> (mtayyabrawan)",
+    "license": "MIT"
 }
